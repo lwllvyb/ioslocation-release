@@ -1,1 +1,2 @@
-bf112f4ac84985941030163f31a3f17b5876ce3ad7b885f53c8962a2c8327829  IOSLocation-v1.0.0-unsigned.ipa
+6a4d2565ba3f4b9fc47a279d826bedc8a71aba2153bf53ca75b4d5ecd5353aa6  IOSLocation-v1.1.0-unsigned.ipa
+a08fdbf214d1e3540aadae2412ef6031f72e0e99044ae5d1cf68f6b4f3ddf7a7  IOSLocation-v1.1.0-lite-unsigned.ipa
